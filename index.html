@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /> 
+  <link rel="icon" href="/favico.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ciemnosc.com</title>
+  <meta name="description" content="Ciemnosc — darkness." />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Dark, gothic vibe font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap" rel="stylesheet">
+
+<style>
+:root { color-scheme: dark; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1 {
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin: 0;
+  font-size: clamp(40px, 12vw, 160px);
+  text-align: center;
+  line-height: 1;
+}
+h1::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+.wrap { position: relative; }
+</style>
+</head>
+<body>
+  <div class="wrap" aria-label="ciemnosc dot com">
+    <h1>ciemnosc</h1>
+  </div>
+</body>
+</html>
+
